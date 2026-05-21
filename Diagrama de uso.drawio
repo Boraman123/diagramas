@@ -1,0 +1,188 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="hFoOEPvKela6GYvaq_dC">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="BbohFyzPC4-APpmexPXI-9" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.036;entryY=0.414;entryDx=0;entryDy=0;entryPerimeter=0;" target="BbohFyzPC4-APpmexPXI-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="Cliente&lt;div&gt;final&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="20" x="45" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-46" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="BbohFyzPC4-APpmexPXI-45" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Patinete" vertex="1">
+          <mxGeometry height="60" width="100" x="230" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Mapa&lt;div&gt;com&lt;div&gt;localização&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="90" x="414" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-20" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="BbohFyzPC4-APpmexPXI-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Desbloqueio via QR Code" vertex="1">
+          <mxGeometry height="60" width="100" x="230" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-32" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="BbohFyzPC4-APpmexPXI-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Locais&amp;nbsp;&lt;div&gt;para&lt;/div&gt;&lt;div&gt;entrega&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="100" x="230" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-21" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="BbohFyzPC4-APpmexPXI-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-57" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="BbohFyzPC4-APpmexPXI-56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Sistema&lt;div&gt;verifica&lt;/div&gt;&lt;div&gt;pagamento&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="100" x="370" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-22" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="BbohFyzPC4-APpmexPXI-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-39" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="BbohFyzPC4-APpmexPXI-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-16" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Ativa desbloqueio" vertex="1">
+          <mxGeometry height="60" width="90" x="414" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-38" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="BbohFyzPC4-APpmexPXI-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-63" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="BbohFyzPC4-APpmexPXI-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-23" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="Analista&amp;nbsp;&lt;div&gt;do&lt;/div&gt;&lt;div&gt;sistema&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="680" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-30" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="BbohFyzPC4-APpmexPXI-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-26" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="Distribuidor do armazém" vertex="1">
+          <mxGeometry height="60" width="30" x="680" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-31" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="BbohFyzPC4-APpmexPXI-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-29" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Distribui&amp;nbsp;&lt;div&gt;os&amp;nbsp;&lt;/div&gt;&lt;div&gt;patinetes&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="100" x="230" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-64" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="BbohFyzPC4-APpmexPXI-56">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="570" y="90" />
+              <mxPoint x="680" y="90" />
+              <mxPoint x="680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-33" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Tempo de uso&lt;div&gt;= valor a pagar&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="100" x="520" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Chega no patinete" vertex="1">
+          <mxGeometry height="30" width="60" x="150" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-47" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="BbohFyzPC4-APpmexPXI-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-45" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Cadastro" vertex="1">
+          <mxGeometry height="60" width="110" x="225" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-49" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="BbohFyzPC4-APpmexPXI-45" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Nome,&lt;div&gt;CPF,&lt;/div&gt;&lt;div&gt;Ano de nascimento&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="130" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-55" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="BbohFyzPC4-APpmexPXI-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-54" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Paga via Pix" vertex="1">
+          <mxGeometry height="60" width="90" x="100" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-56" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="BD" vertex="1">
+          <mxGeometry height="60" width="80" x="580" y="-30" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-58" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Envia para o banco de dados" vertex="1">
+          <mxGeometry height="30" width="60" x="510" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-60" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ativa localização&amp;nbsp;&lt;div&gt;em tempo&lt;/div&gt;&lt;div&gt;real&lt;/div&gt;" vertex="1">
+          <mxGeometry height="15" width="50" x="400" y="252.5" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-65" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Envia para o Banco de Dados" vertex="1">
+          <mxGeometry height="30" width="60" x="690" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-73" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="BbohFyzPC4-APpmexPXI-71">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-66" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Analista de dados" vertex="1">
+          <mxGeometry height="60" width="30" x="710" y="-150" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-70" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="BbohFyzPC4-APpmexPXI-56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-72" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="BbohFyzPC4-APpmexPXI-71">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-68" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Engenheiro de dados" vertex="1">
+          <mxGeometry height="60" width="30" x="400" y="-100" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-79" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="BbohFyzPC4-APpmexPXI-78" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-71" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Planilha com dados de uso e locais mais visitados" vertex="1">
+          <mxGeometry height="80" width="95" x="547.5" y="-190" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-77" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-76" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="BbohFyzPC4-APpmexPXI-71">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-76" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Cientista de dados&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="30" x="405" y="-200" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-87" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-78" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="BbohFyzPC4-APpmexPXI-82">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-78" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Plano para distribuições" vertex="1">
+          <mxGeometry height="80" width="110" x="540" y="-300" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-91" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-80" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="BbohFyzPC4-APpmexPXI-89">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-80" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Comandar a redistribuição" vertex="1">
+          <mxGeometry height="80" width="110" x="827" y="-190" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-83" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="BbohFyzPC4-APpmexPXI-80">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="-320" />
+              <mxPoint x="980" y="-150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-82" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Gerente de&amp;nbsp;&lt;div&gt;distribuição&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="827" y="-290" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-89" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Armazém" vertex="1">
+          <mxGeometry height="80" width="120" x="822" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-93" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Envia para o armazém" vertex="1">
+          <mxGeometry height="30" width="60" x="897" y="-15" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-94" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Armazém envia para o distribuidor" vertex="1">
+          <mxGeometry height="30" width="60" x="767" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="BbohFyzPC4-APpmexPXI-95" edge="1" parent="1" source="BbohFyzPC4-APpmexPXI-89" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="BbohFyzPC4-APpmexPXI-26">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="882" y="320" />
+              <mxPoint x="695" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
